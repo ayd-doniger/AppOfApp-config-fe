@@ -9,7 +9,7 @@ spec:
   source:
     repoURL: https://github.com/ayd-doniger/AppOfApp-config-fe.git
     targetRevision: main
-    path: manifests-fe
+    path: manifst-fe
 
   destination:
     server: https://kubernetes.default.svc
